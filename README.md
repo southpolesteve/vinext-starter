@@ -25,10 +25,6 @@ vinext reimplements the Next.js API surface on top of Vite, giving you:
 - React Server Components (App Router)
 - Deploy anywhere (Cloudflare Workers natively supported)
 
-## Live Demo
-
-This app is deployed at: https://vinext-starter.pika.workers.dev
-
 ## Learn More
 
 - [vinext Documentation](https://github.com/cloudflare/vinext)
