@@ -9,10 +9,10 @@ A Next.js app running on [vinext](https://github.com/cloudflare/vinext) - the Ne
 npm install
 
 # Run locally
-npm run dev:vinext
+npm run dev
 
 # Build for production
-npm run build:vinext
+npm run build
 
 # Deploy to Cloudflare Workers
 npx vinext deploy
